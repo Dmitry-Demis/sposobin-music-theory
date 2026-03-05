@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§4. Ступени звукоряда — Теория Музыки</title>
+    <meta name="description" content="Основные ступени звукоряда и их названия. Слоговая и буквенная системы обозначения нот.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- ABCjs from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/abcjs@6.2.3/dist/abcjs-basic-min.js"></script>
+
+    <!-- Soundfont for real instruments -->
+    <script src="https://cdn.jsdelivr.net/npm/soundfont-player@0.12.0/dist/soundfont-player.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/quiz-game.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../../index.html" class="header-logo">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 18.5C10 19.88 8.88 21 7.5 21S5 19.88 5 18.5 6.12 16 7.5 16c.53 0 1.02.15 1.44.41L10 9V18.5z" fill="currentColor"/>
+                    <path d="M22 14.5c0 1.38-1.12 2.5-2.5 2.5S17 15.88 17 14.5s1.12-2.5 2.5-2.5c.53 0 1.02.15 1.44.41L22 5v9.5z" fill="currentColor"/>
+                    <line x1="10" y1="9" x2="22" y2="5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Теория Музыки
+            </a>
+
+            <nav class="header-nav">
+                <a href="../../index.html">Главная</a>
+                <a href="paragraph-1.html" class="active">Глава I</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="page-wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-title">Глава I. Звук. Его высота</div>
+                <ul class="sidebar-nav">
+                    <li><a href="paragraph-1.html"><span class="nav-number">§1</span> Звук</a></li>
+                    <li><a href="paragraph-2.html"><span class="nav-number">§2</span> Свойства звука</a></li>
+                    <li><a href="paragraph-3.html"><span class="nav-number">§3</span> Муз. система</a></li>
+                    <li><a href="paragraph-4.html" class="active"><span class="nav-number">§4</span> Ступени</a></li>
+                    <li><a href="paragraph-5.html"><span class="nav-number">§5</span> Нотный стан</a></li>
+                    <li><a href="paragraph-6.html"><span class="nav-number">§6</span> Доб. линии</a></li>
+                    <li><a href="paragraph-7.html"><span class="nav-number">§7</span> Октавы</a></li>
+                    <li><a href="paragraph-8.html"><span class="nav-number">§8</span> Диапазон</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="chapter-content">
+
+                <!-- Section Badge -->
+                <div class="section-badge section-badge--chapter">Глава I</div>
+                <h1>§ 4. Ступени звукоряда и их названия</h1>
+
+                <h2 id="chto-takoe-stupen">Что такое ступень?</h2>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Ступень</strong> — это звук музыкальной системы.
+                    </p>
+                </div>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Основными ступенями</strong> называются семь ступеней музыкальной системы (звукоряда),
+                        которым даны самостоятельные названия.
+                    </p>
+                </div>
+
+                <p>
+                    Основным ступеням соответствуют звуки, извлекаемые на <strong>белых клавишах фортепиано</strong>.
+                    На фортепианной клавиатуре имеется 52 таких белых клавиши, и они соответствуют 52 основным
+                    ступеням звукоряда.
+                </p>
+
+                <h2 id="nazvaniya-stupeney">Названия основных ступеней</h2>
+
+                <p>
+                    Применяются же к ним лишь <strong>семь названий</strong>, которые периодически повторяются
+                    и относятся к соответственно высоким (справа на клавиатуре), низким (слева на клавиатуре)
+                    и средним звукам.
+                </p>
+
+                <!-- Таблица названий -->
+                <div class="theory-card">
+                    <h3>Две системы названий звуков</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Система</th>
+                                <th colspan="7">Названия ступеней</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Слоговая</strong></td>
+                                <td>до</td>
+                                <td>ре</td>
+                                <td>ми</td>
+                                <td>фа</td>
+                                <td>соль</td>
+                                <td>ля</td>
+                                <td>си</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Буквенная</strong></td>
+                                <td>C</td>
+                                <td>D</td>
+                                <td>E</td>
+                                <td>F</td>
+                                <td>G</td>
+                                <td>A</td>
+                                <td>H (B)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="definition definition--note" data-label="Важно">
+                    <p>
+                        Каждая восьмая (подряд по счёту) ступень сходна с той, которая взята в качестве первой.
+                        Поэтому она носит одинаковое с первой ступенью название. Подробнее об этом будет
+                        рассказано в § 7 (Октавная система).
+                    </p>
+                </div>
+
+                <!-- Интерактивное пианино -->
+                <h2 id="interaktivnoe-piano">🎹 Интерактивное пианино</h2>
+
+                <p>
+                    Нажимайте на белые клавиши, чтобы услышать основные ступени звукоряда.
+                    Обратите внимание на названия нот на русском и латинском языках.
+                </p>
+
+                <div class="piano-container">
+                    <div id="piano-paragraph-4"></div>
+                </div>
+
+                <!-- ABC нотация с основными ступенями -->
+                <div class="music-example">
+                    <h3>🎼 Основные ступени звукоряда</h3>
+                    <p>Семь основных ступеней в восходящем порядке:</p>
+                    <div id="abc-basic-steps" class="abc-container"></div>
+                    <div class="note-labels-container">
+                        <div class="note-label"><span class="ru">до</span><span class="lat">C</span></div>
+                        <div class="note-label"><span class="ru">ре</span><span class="lat">D</span></div>
+                        <div class="note-label"><span class="ru">ми</span><span class="lat">E</span></div>
+                        <div class="note-label"><span class="ru">фа</span><span class="lat">F</span></div>
+                        <div class="note-label"><span class="ru">соль</span><span class="lat">G</span></div>
+                        <div class="note-label"><span class="ru">ля</span><span class="lat">A</span></div>
+                        <div class="note-label"><span class="ru">си</span><span class="lat">H</span></div>
+                        <div class="note-label"><span class="ru">до</span><span class="lat">C</span></div>
+                    </div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-basic" class="instrument-select">
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="cello">🎻 Виолончель</option>
+                            <option value="flute">🎺 Флейта</option>
+                        </select>
+                        <button class="play-btn" onclick="playBasicSteps()">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <h2 id="istoriya-nazvaniy">История названий</h2>
+
+                <p>
+                    Названия основных ступеней сложились в <strong>средние века</strong>, в то время,
+                    когда они действительно были не только основными, но и почти единственными.
+                </p>
+
+                <h3 id="slogovaya-sistema">Слоговая система</h3>
+
+                <div class="info-grid">
+                    <div class="info-item" style="border-top: 3px solid var(--accent-blue);">
+                        <div class="info-icon">🎵</div>
+                        <div class="info-text">
+                            <h4>Происхождение</h4>
+                            <p>
+                                Слоговая система основана на <strong>начальных слогах</strong> частей (строф)
+                                одного средневекового гимна.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="border-top: 3px solid var(--accent-purple);">
+                        <div class="info-icon">📜</div>
+                        <div class="info-text">
+                            <h4>Изменения</h4>
+                            <ul>
+                                <li><strong>Si</strong> было добавлено позже</li>
+                                <li>Первоначальное <strong>Ut</strong> заменено на <strong>До</strong> (удобнее для пения)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="definition definition--note" data-label="В России">
+                    <p>
+                        В нашей стране <strong>слоговая система наиболее распространена</strong>.
+                        Мы используем названия: до, ре, ми, фа, соль, ля, си.
+                    </p>
+                </div>
+
+                <h3 id="bukvennaya-sistema">Буквенная система</h3>
+
+                <p>
+                    Существующая, наряду со слоговой, <span class="key-term">буквенная система</span>
+                    названий звуков основана на буквах латинского алфавита.
+                </p>
+
+                <!-- SVG диаграмма буквенной системы -->
+                <div class="diagram-block">
+                    <div class="diagram-title">Буквенная система обозначения нот</div>
+                    <svg viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">
+                        <!-- Ноты -->
+                        <circle cx="80" cy="100" r="25" fill="rgba(88, 166, 255, 0.2)" stroke="#58a6ff" stroke-width="2"/>
+                        <text x="80" y="110" text-anchor="middle" fill="#58a6ff" font-size="24" font-weight="bold">C</text>
+                        <text x="80" y="145" text-anchor="middle" fill="#8b949e" font-size="14">до</text>
+
+                        <circle cx="180" cy="100" r="25" fill="rgba(88, 166, 255, 0.2)" stroke="#58a6ff" stroke-width="2"/>
+                        <text x="180" y="110" text-anchor="middle" fill="#58a6ff" font-size="24" font-weight="bold">D</text>
+                        <text x="180" y="145" text-anchor="middle" fill="#8b949e" font-size="14">ре</text>
+
+                        <circle cx="280" cy="100" r="25" fill="rgba(88, 166, 255, 0.2)" stroke="#58a6ff" stroke-width="2"/>
+                        <text x="280" y="110" text-anchor="middle" fill="#58a6ff" font-size="24" font-weight="bold">E</text>
+                        <text x="280" y="145" text-anchor="middle" fill="#8b949e" font-size="14">ми</text>
+
+                        <circle cx="380" cy="100" r="25" fill="rgba(88, 166, 255, 0.2)" stroke="#58a6ff" stroke-width="2"/>
+                        <text x="380" y="110" text-anchor="middle" fill="#58a6ff" font-size="24" font-weight="bold">F</text>
+                        <text x="380" y="145" text-anchor="middle" fill="#8b949e" font-size="14">фа</text>
+
+                        <circle cx="480" cy="100" r="25" fill="rgba(88, 166, 255, 0.2)" stroke="#58a6ff" stroke-width="2"/>
+                        <text x="480" y="110" text-anchor="middle" fill="#58a6ff" font-size="24" font-weight="bold">G</text>
+                        <text x="480" y="145" text-anchor="middle" fill="#8b949e" font-size="14">соль</text>
+
+                        <circle cx="580" cy="100" r="25" fill="rgba(88, 166, 255, 0.2)" stroke="#58a6ff" stroke-width="2"/>
+                        <text x="580" y="110" text-anchor="middle" fill="#58a6ff" font-size="24" font-weight="bold">A</text>
+                        <text x="580" y="145" text-anchor="middle" fill="#8b949e" font-size="14">ля</text>
+
+                        <circle cx="680" cy="100" r="25" fill="rgba(88, 166, 255, 0.2)" stroke="#58a6ff" stroke-width="2"/>
+                        <text x="680" y="110" text-anchor="middle" fill="#58a6ff" font-size="24" font-weight="bold">H</text>
+                        <text x="680" y="145" text-anchor="middle" fill="#8b949e" font-size="14">си</text>
+
+                        <text x="400" y="30" text-anchor="middle" fill="#8b949e" font-size="13" font-style="italic">
+                            Латинские буквы для обозначения нот
+                        </text>
+                    </svg>
+                </div>
+
+                <div class="theory-card">
+                    <h4>Почему буквы расположены не по алфавиту?</h4>
+                    <p>
+                        Неправильное, с точки зрения алфавитного порядка, расположение букв в названиях звуков
+                        объясняется тем, что в средние века <strong>основным в звукоряде считался звук «ля» (A)</strong>,
+                        и за ним следовал звук «си-бемоль», обозначавшийся по порядку буквой <strong>B</strong>.
+                    </p>
+                    <p>
+                        Впоследствии основное значение вместо «си-бемоль» (B) приобрела ступень <strong>«си»</strong>.
+                        Для неё понадобилось ввести букву <strong>H</strong>, следующую по алфавиту за уже
+                        использованными буквами (от A до G).
+                    </p>
+                </div>
+
+                <h3 id="primenenie-sistem">Применение систем</h3>
+
+                <div class="info-grid">
+                    <div class="info-item" style="border-top: 3px solid var(--accent-green);">
+                        <div class="info-icon">🇷🇺</div>
+                        <div class="info-text">
+                            <h4>В России</h4>
+                            <p>
+                                Буквенная система применяется большей частью, вследствие её краткости,
+                                для обозначения <strong>тональностей</strong> (см. § 69), а для обозначения
+                                звуков — почти исключительно в музыкально-научной литературе.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="border-top: 3px solid var(--accent-orange);">
+                        <div class="info-icon">🌍</div>
+                        <div class="info-text">
+                            <h4>В других странах</h4>
+                            <p>
+                                В некоторых других странах (Германия, Англия, Голландия) <strong>буквенная
+                                система является основной</strong> для обозначения звуков.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 id="itogi">Итоги параграфа</h2>
+
+                <div class="theory-card">
+                    <h4>Что мы узнали:</h4>
+                    <ul>
+                        <li>
+                            <strong>Ступень</strong> — это звук музыкальной системы.
+                        </li>
+                        <li>
+                            <strong>Основных ступеней семь</strong>, им соответствуют белые клавиши фортепиано.
+                        </li>
+                        <li>
+                            Существуют две системы названий: <strong>слоговая</strong> (до, ре, ми...)
+                            и <strong>буквенная</strong> (C, D, E...).
+                        </li>
+                        <li>
+                            В России наиболее распространена <strong>слоговая система</strong>.
+                        </li>
+                        <li>
+                            Буквенная система используется для обозначения тональностей и в научной литературе.
+                        </li>
+                        <li>
+                            Названия ступеней периодически повторяются через каждые восемь ступеней.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quiz Game -->
+                <h2 id="quiz">🎮 Проверьте свои знания</h2>
+                <p>Пройдите интерактивный квиз и проверьте, как хорошо вы усвоили материал параграфа!</p>
+                <div id="quiz-paragraph-4"></div>
+
+                <!-- Page Navigation -->
+                <nav class="page-nav">
+                    <a href="paragraph-3.html" class="page-nav-link">
+                        <span class="page-nav-label">&larr; Назад</span>
+                        <span class="page-nav-title">§3. Муз. система</span>
+                    </a>
+                    <a href="paragraph-5.html" class="page-nav-link page-nav-link--next">
+                        <span class="page-nav-label">Далее &rarr;</span>
+                        <span class="page-nav-title">§5. Нотный стан</span>
+                    </a>
+                </nav>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Основано на учебнике «Элементарная теория музыки» — И.В. Способин, 1963</p>
+        <p style="margin-top: var(--space-2);">Интерактивный образовательный проект</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="../../js/soundfont-audio-engine.js"></script>
+    <script src="../../js/piano.js"></script>
+    <script src="../../js/navigation.js"></script>
+    <script src="../../js/quiz-game.js"></script>
+    <script src="../../js/quiz-questions-p4.js"></script>
+
+    <script>
+        // ABC notation
+        const basicStepsABC = `X:1
+T:Основные ступени
+M:4/4
+K:C
+L:1/4
+C D E F | G A B c ||
+w: до ре ми фа соль ля си до`;
+
+        // Render notation
+        ABCJS.renderAbc("abc-basic-steps", basicStepsABC, {
+            responsive: "resize",
+            add_classes: true
+        });
+
+        // Create piano
+        MiniPiano.create('piano-paragraph-4', {
+            startNote: 'C3',
+            endNote: 'C6',
+            showLabels: true,
+            labelType: 'both'
+        });
+
+        // Prevent multiple simultaneous playbacks
+        let isPlayingSteps = false;
+
+        // Play basic steps with highlighting
+        async function playBasicSteps() {
+            if (isPlayingSteps) {
+                console.log('⏸️ Already playing, ignoring click');
+                return;
+            }
+
+            isPlayingSteps = true;
+
+            try {
+                const select = document.getElementById('instrument-basic');
+                const instrumentMap = {
+                    'acoustic_grand_piano': 'piano',
+                    'violin': 'violin',
+                    'cello': 'cello',
+                    'flute': 'flute'
+                };
+                const instrument = instrumentMap[select.value] || 'piano';
+
+                await window.soundfontAudioEngine.init();
+                await window.soundfontAudioEngine.setInstrument(instrument);
+
+                const notes = ['C4', 'D4', 'E4', 'F4', 'G4', 'A4', 'B4', 'C5'];
+                const container = document.getElementById('abc-basic-steps');
+                const noteElements = container.querySelectorAll('.abcjs-note_');
+
+                const origColors = new Map();
+
+                for (let i = 0; i < notes.length; i++) {
+                    // Clear previous
+                    noteElements.forEach(el => {
+                        const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (origColors.has(p)) {
+                                p.setAttribute('fill', origColors.get(p).fill);
+                                p.setAttribute('stroke', origColors.get(p).stroke);
+                            }
+                        });
+                    });
+
+                    // Highlight current in GREEN
+                    if (noteElements[i]) {
+                        const paths = noteElements[i].querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (!origColors.has(p)) {
+                                origColors.set(p, {
+                                    fill: p.getAttribute('fill'),
+                                    stroke: p.getAttribute('stroke')
+                                });
+                            }
+                            p.setAttribute('fill', '#3fb950');
+                            p.setAttribute('stroke', '#3fb950');
+                        });
+                    }
+
+                    // Play note
+                    window.soundfontAudioEngine.playNote(notes[i], 0.5);
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+
+                // Clear all
+                noteElements.forEach(el => {
+                    const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                    paths.forEach(p => {
+                        if (origColors.has(p)) {
+                            p.setAttribute('fill', origColors.get(p).fill);
+                            p.setAttribute('stroke', origColors.get(p).stroke);
+                        }
+                    });
+                });
+
+                console.log('✅ Playback finished');
+            } catch (error) {
+                console.error('❌ Error:', error);
+            } finally {
+                isPlayingSteps = false;
+            }
+        }
+
+        // Initialize Quiz Game
+        new QuizGame('quiz-paragraph-4', quizQuestionsP4, {
+            pointsPerCorrect: 5,
+            showFeedback: true
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Элементарная теория музыки — И.В. Способин</title>
+    <meta name="description" content="Интерактивный учебник по элементарной теории музыки на основе книги И.В. Способина. Изучайте сольфеджио с нотной визуализацией и интерактивным пианино.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/landing.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body class="landing-page">
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="header-logo">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 18.5C10 19.88 8.88 21 7.5 21S5 19.88 5 18.5 6.12 16 7.5 16c.53 0 1.02.15 1.44.41L10 9V18.5z" fill="currentColor"/>
+                    <path d="M22 14.5c0 1.38-1.12 2.5-2.5 2.5S17 15.88 17 14.5s1.12-2.5 2.5-2.5c.53 0 1.02.15 1.44.41L22 5v9.5z" fill="currentColor"/>
+                    <line x1="10" y1="9" x2="22" y2="5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Теория Музыки
+            </a>
+
+            <nav class="header-nav">
+                <a href="index.html" class="active">Главная</a>
+                <a href="pages/chapter-1/paragraph-1.html">Глава I</a>
+                <a href="pages/paragraph-5.html">Глава I (прод.)</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Открыть меню">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="page-wrapper">
+        <main class="main-content">
+
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-bg-lines">
+                    <div class="line" style="top: 35%"></div>
+                    <div class="line" style="top: 40%"></div>
+                    <div class="line" style="top: 45%"></div>
+                    <div class="line" style="top: 50%"></div>
+                    <div class="line" style="top: 55%"></div>
+                </div>
+
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        🎓 Интерактивный учебник
+                    </div>
+
+                    <h1>
+                        <span class="text-gradient">Элементарная</span><br>
+                        теория музыки
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Изучайте основы музыкальной грамоты по учебнику И.В. Способина
+                        с интерактивными нотными примерами, звуковой визуализацией
+                        и виртуальным пианино
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="pages/chapter-1/paragraph-1.html" class="btn btn--primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            Начать обучение
+                        </a>
+                        <a href="#chapters" class="btn btn--secondary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                            Содержание
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapters Grid -->
+            <section class="chapters-section" id="chapters">
+                <div class="section-header">
+                    <h2>Содержание курса</h2>
+                    <p>Глава I: Звук. Его высота — 8 параграфов по учебнику И.В. Способина</p>
+                </div>
+
+                <div class="chapters-grid">
+                    <a href="pages/chapter-1/paragraph-1.html" class="chapter-card" style="--card-color: #58a6ff">
+                        <span class="card-number">§ 1</span>
+                        <h3>Звук</h3>
+                        <p>Звук как физическое явление. Источники звука, звуковые волны и органы слуха. Музыкальные и шумовые звуки.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+
+                    <a href="pages/chapter-1/paragraph-2.html" class="chapter-card" style="--card-color: #bc8cff">
+                        <span class="card-number">§ 2</span>
+                        <h3>Свойства и качества звука</h3>
+                        <p>Высота, длительность, громкость и тембр. Физические свойства звуковых колебаний. Обертоны и состав звука.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+
+                    <a href="pages/chapter-1/paragraph-3.html" class="chapter-card" style="--card-color: #3fb950">
+                        <span class="card-number">§ 3</span>
+                        <h3>Музыкальная система. Звукоряд</h3>
+                        <p>Совокупность звуков определённой высоты. Звукоряд и его организация. 88 звуков фортепиано.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+
+                    <a href="pages/chapter-1/paragraph-4.html" class="chapter-card" style="--card-color: #f0883e">
+                        <span class="card-number">§ 4</span>
+                        <h3>Ступени звукоряда и их названия</h3>
+                        <p>Семь основных ступеней: до, ре, ми, фа, соль, ля, си. Слоговая и буквенная системы названий.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+
+                    <a href="pages/chapter-1/paragraph-5.html" class="chapter-card" style="--card-color: #39d2c0">
+                        <span class="card-number">§ 5</span>
+                        <h3>Обозначение звука. Нотный стан</h3>
+                        <p>Ноты и нотный стан из пяти линий. Начальная черта, акколада. Размещение нот на линиях и между ними.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+
+                    <a href="pages/chapter-1/paragraph-6.html" class="chapter-card" style="--card-color: #f778ba">
+                        <span class="card-number">§ 6</span>
+                        <h3>Добавочные линии</h3>
+                        <p>Короткие линии для нот выше и ниже нотного стана. Счёт добавочных линий сверху и снизу.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+
+                    <a href="pages/chapter-1/paragraph-7.html" class="chapter-card" style="--card-color: #e3b341">
+                        <span class="card-number">§ 7</span>
+                        <h3>Октавная система</h3>
+                        <p>Деление звукоряда на октавы. Семь полных октав фортепиано: от субконтроктавы до пятой октавы.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+
+                    <a href="pages/chapter-1/paragraph-8.html" class="chapter-card" style="--card-color: #f85149">
+                        <span class="card-number">§ 8</span>
+                        <h3>Диапазон. Регистр</h3>
+                        <p>Музыкальный диапазон — общий объём звукоряда. Регистры: низкий, средний и высокий. Их характерная окраска.</p>
+                        <span class="card-arrow">Изучить →</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2>Интерактивное обучение</h2>
+                        <p>Современные инструменты для изучения музыкальной теории</p>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🎼</div>
+                            <h3>Нотная визуализация</h3>
+                            <p>ABC-нотация с подсветкой текущей ноты зелёным цветом и движущимся курсором при проигрывании</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎹</div>
+                            <h3>Виртуальное пианино</h3>
+                            <p>Интерактивная клавиатура с отображением названий нот на русском и латинском языках</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎵</div>
+                            <h3>Звуковые примеры</h3>
+                            <p>Прослушивание музыкальных примеров прямо на странице с визуальной обратной связью</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">📱</div>
+                            <h3>Адаптивный дизайн</h3>
+                            <p>Удобное изучение на любом устройстве — от смартфона до настольного компьютера</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Основано на учебнике «Элементарная теория музыки» — И.В. Способин, 1963</p>
+        <p style="margin-top: var(--space-2);">Интерактивный образовательный проект</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/navigation.js"></script>
+
+</body>
+</html>

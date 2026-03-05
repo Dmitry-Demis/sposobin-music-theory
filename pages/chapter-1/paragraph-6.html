@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§6. Добавочные линии — Теория Музыки</title>
+    <meta name="description" content="Добавочные линии для расширения диапазона нотного стана">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/abcjs@6.2.3/dist/abcjs-basic-min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/soundfont-player@0.12.0/dist/soundfont-player.min.js"></script>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/quiz-game.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../../index.html" class="header-logo">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 18.5C10 19.88 8.88 21 7.5 21S5 19.88 5 18.5 6.12 16 7.5 16c.53 0 1.02.15 1.44.41L10 9V18.5z" fill="currentColor"/>
+                    <path d="M22 14.5c0 1.38-1.12 2.5-2.5 2.5S17 15.88 17 14.5s1.12-2.5 2.5-2.5c.53 0 1.02.15 1.44.41L22 5v9.5z" fill="currentColor"/>
+                    <line x1="10" y1="9" x2="22" y2="5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Теория Музыки
+            </a>
+            <nav class="header-nav">
+                <a href="../../index.html">Главная</a>
+                <a href="paragraph-1.html" class="active">Глава I</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Открыть меню">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+    <div class="page-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-title">Глава I. Звук. Его высота</div>
+                <ul class="sidebar-nav">
+                    <li><a href="paragraph-1.html"><span class="nav-number">§1</span> Звук</a></li>
+                    <li><a href="paragraph-2.html"><span class="nav-number">§2</span> Свойства звука</a></li>
+                    <li><a href="paragraph-3.html"><span class="nav-number">§3</span> Муз. система</a></li>
+                    <li><a href="paragraph-4.html"><span class="nav-number">§4</span> Ступени</a></li>
+                    <li><a href="paragraph-5.html"><span class="nav-number">§5</span> Нотный стан</a></li>
+                    <li><a href="paragraph-6.html" class="active"><span class="nav-number">§6</span> Доб. линии</a></li>
+                    <li><a href="paragraph-7.html"><span class="nav-number">§7</span> Октавы</a></li>
+                    <li><a href="paragraph-8.html"><span class="nav-number">§8</span> Диапазон</a></li>
+                </ul>
+            </div>
+        </aside>
+        <main class="main-content">
+            <div class="chapter-content">
+                <div class="section-badge section-badge--chapter">Глава I</div>
+                <h1>§ 6. Добавочные линии</h1>
+                <h2 id="chto-takoe">Что такое добавочные линии?</h2>
+                <div class="definition" data-label="Определение">
+                    <p><strong>Добавочные линии</strong> — это короткие линии для одной ноты, помещаемые выше или ниже нотного стана.</p>
+                </div>
+                <p>Пять линий нотного стана не всегда достаточно для записи всех звуков. Добавочные линии расширяют диапазон нотной записи.</p>
+
+                <h2 id="schet-liniy">Счёт добавочных линий</h2>
+                <div class="info-grid">
+                    <div class="info-item" style="border-top: 3px solid var(--accent-blue);">
+                        <div class="info-icon">⬆️</div>
+                        <div class="info-text">
+                            <h4>Сверху (восходящее)</h4>
+                            <ul>
+                                <li>На 1-й добавочной линии сверху</li>
+                                <li>Над 1-й добавочной линией</li>
+                                <li>На 2-й добавочной линии сверху</li>
+                                <li>И т.д.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="info-item" style="border-top: 3px solid var(--accent-purple);">
+                        <div class="info-icon">⬇️</div>
+                        <div class="info-text">
+                            <h4>Снизу (нисходящее)</h4>
+                            <ul>
+                                <li>На 1-й добавочной линии снизу</li>
+                                <li>Под 1-й добавочной линией</li>
+                                <li>На 2-й добавочной линии снизу</li>
+                                <li>И т.д.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 id="primery">🎼 Примеры добавочных линий</h2>
+                <h3>Добавочные линии сверху</h3>
+                <div class="music-example">
+                    <p>Ноты выше нотного стана:</p>
+                    <div id="abc-above" class="abc-container"></div>
+                    <div class="note-labels-container">
+                        <div class="note-label"><span class="ru">до²</span><span class="lat">C5</span></div>
+                        <div class="note-label"><span class="ru">ре²</span><span class="lat">D5</span></div>
+                        <div class="note-label"><span class="ru">ми²</span><span class="lat">E5</span></div>
+                        <div class="note-label"><span class="ru">фа²</span><span class="lat">F5</span></div>
+                        <div class="note-label"><span class="ru">соль²</span><span class="lat">G5</span></div>
+                    </div>
+                    <button class="play-btn" onclick="playAbove()">▶ Воспроизвести</button>
+                </div>
+
+                <h3>Добавочные линии снизу</h3>
+                <div class="music-example">
+                    <p>Ноты ниже нотного стана:</p>
+                    <div id="abc-below" class="abc-container"></div>
+                    <div class="note-labels-container">
+                        <div class="note-label"><span class="ru">до</span><span class="lat">C3</span></div>
+                        <div class="note-label"><span class="ru">си</span><span class="lat">B2</span></div>
+                        <div class="note-label"><span class="ru">ля</span><span class="lat">A2</span></div>
+                        <div class="note-label"><span class="ru">соль</span><span class="lat">G2</span></div>
+                        <div class="note-label"><span class="ru">фа</span><span class="lat">F2</span></div>
+                    </div>
+                    <button class="play-btn" onclick="playBelow()">▶ Воспроизвести</button>
+                </div>
+
+                <h2 id="diagram">Визуализация добавочных линий</h2>
+                <div class="diagram-block">
+                    <div class="diagram-title">Расположение добавочных линий</div>
+                    <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Основной нотный стан -->
+                        <line x1="100" y1="200" x2="500" y2="200" stroke="#e0e0ff" stroke-width="2"/>
+                        <line x1="100" y1="220" x2="500" y2="220" stroke="#e0e0ff" stroke-width="2"/>
+                        <line x1="100" y1="240" x2="500" y2="240" stroke="#e0e0ff" stroke-width="2"/>
+                        <line x1="100" y1="260" x2="500" y2="260" stroke="#e0e0ff" stroke-width="2"/>
+                        <line x1="100" y1="280" x2="500" y2="280" stroke="#e0e0ff" stroke-width="2"/>
+                        
+                        <!-- Добавочные линии сверху -->
+                        <line x1="180" y1="160" x2="220" y2="160" stroke="#58a6ff" stroke-width="2"/>
+                        <circle cx="200" cy="160" r="8" fill="#58a6ff"/>
+                        <text x="230" y="165" fill="#58a6ff" font-size="12">1-я сверху</text>
+                        
+                        <line x1="280" y1="120" x2="320" y2="120" stroke="#58a6ff" stroke-width="2"/>
+                        <circle cx="300" cy="120" r="8" fill="#58a6ff"/>
+                        <text x="330" y="125" fill="#58a6ff" font-size="12">2-я сверху</text>
+                        
+                        <!-- Добавочные линии снизу -->
+                        <line x1="180" y1="320" x2="220" y2="320" stroke="#bc8cff" stroke-width="2"/>
+                        <circle cx="200" cy="320" r="8" fill="#bc8cff"/>
+                        <text x="230" y="325" fill="#bc8cff" font-size="12">1-я снизу</text>
+                        
+                        <line x1="280" y1="360" x2="320" y2="360" stroke="#bc8cff" stroke-width="2"/>
+                        <circle cx="300" cy="360" r="8" fill="#bc8cff"/>
+                        <text x="330" y="365" fill="#bc8cff" font-size="12">2-я снизу</text>
+                        
+                        <text x="300" y="30" text-anchor="middle" fill="#8b949e" font-size="14" font-style="italic">
+                            Добавочные линии расширяют диапазон
+                        </text>
+                    </svg>
+                </div>
+
+                <h2 id="ogranichenia">Практические ограничения</h2>
+                <div class="definition definition--important" data-label="Важно">
+                    <p>Теоретически количество добавочных линий неограниченно, но практически их обычно не бывает больше <strong>пяти</strong> как снизу, так и сверху.</p>
+                </div>
+                <div class="definition definition--note" data-label="Совет">
+                    <p>Слишком много добавочных линий затрудняют чтение нот. При необходимости используют смену ключа или октавный перенос (см. § 10).</p>
+                </div>
+
+                <h2 id="piano">🎹 Интерактивное пианино</h2>
+                <p>Нажимайте на клавиши и наблюдайте, как звуки выходят за пределы основного нотного стана:</p>
+                <div class="piano-container">
+                    <div id="piano-paragraph-6"></div>
+                </div>
+
+                <h2 id="itogi">Итоги параграфа</h2>
+                <div class="theory-card">
+                    <h4>Что мы узнали:</h4>
+                    <ul>
+                        <li><strong>Добавочные линии</strong> — короткие линии для одной ноты выше или ниже нотного стана.</li>
+                        <li>Счёт ведётся от нотного стана: 1-я, 2-я, 3-я и т.д.</li>
+                        <li>Добавочные линии расширяют диапазон нотной записи.</li>
+                        <li>Практически используется не более 5 добавочных линий.</li>
+                        <li>При большом количестве линий лучше использовать смену ключа.</li>
+                    </ul>
+                </div>
+
+                <h2 id="quiz">🎮 Проверьте свои знания</h2>
+                <p>Пройдите интерактивный квиз и проверьте, как хорошо вы усвоили материал параграфа!</p>
+                <div id="quiz-paragraph-6"></div>
+
+                <nav class="page-nav">
+                    <a href="paragraph-5.html" class="page-nav-link">
+                        <span class="page-nav-label">&larr; Назад</span>
+                        <span class="page-nav-title">§5. Нотный стан</span>
+                    </a>
+                    <a href="paragraph-7.html" class="page-nav-link page-nav-link--next">
+                        <span class="page-nav-label">Далее &rarr;</span>
+                        <span class="page-nav-title">§7. Октавы</span>
+                    </a>
+                </nav>
+            </div>
+        </main>
+    </div>
+    <footer class="site-footer">
+        <p>Основано на учебнике «Элементарная теория музыки» — И.В. Способин, 1963</p>
+        <p style="margin-top: var(--space-2);">Интерактивный образовательный проект</p>
+    </footer>
+    <script src="../../js/soundfont-audio-engine.js"></script>
+    <script src="../../js/piano.js"></script>
+    <script src="../../js/navigation.js"></script>
+    <script src="../../js/quiz-game.js"></script>
+    <script src="../../js/quiz-questions-p6.js"></script>
+    <script>
+        const aboveABC = `X:1\nT:Добавочные линии сверху\nM:4/4\nK:C\nL:1/4\nc' d' e' f' g' ||`;
+        const belowABC = `X:2\nT:Добавочные линии снизу\nM:4/4\nK:C\nL:1/4\nc B A G F ||`;
+        
+        ABCJS.renderAbc("abc-above", aboveABC, {responsive: "resize", add_classes: true});
+        ABCJS.renderAbc("abc-below", belowABC, {responsive: "resize", add_classes: true});
+        
+        MiniPiano.create('piano-paragraph-6', {startNote: 'C2', endNote: 'C7', showLabels: true, labelType: 'both'});
+        
+        let isPlaying = false;
+        
+        async function playAbove() {
+            if (isPlaying) return;
+            isPlaying = true;
+            try {
+                await window.soundfontAudioEngine.init();
+                await window.soundfontAudioEngine.setInstrument('piano');
+                const notes = ['C5', 'D5', 'E5', 'F5', 'G5'];
+                const container = document.getElementById('abc-above');
+                const noteElements = container.querySelectorAll('.abcjs-note_');
+                const origColors = new Map();
+                for (let i = 0; i < notes.length; i++) {
+                    noteElements.forEach(el => {
+                        const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (origColors.has(p)) {
+                                p.setAttribute('fill', origColors.get(p).fill);
+                                p.setAttribute('stroke', origColors.get(p).stroke);
+                            }
+                        });
+                    });
+                    if (noteElements[i]) {
+                        const paths = noteElements[i].querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (!origColors.has(p)) {
+                                origColors.set(p, {fill: p.getAttribute('fill'), stroke: p.getAttribute('stroke')});
+                            }
+                            p.setAttribute('fill', '#3fb950');
+                            p.setAttribute('stroke', '#3fb950');
+                        });
+                    }
+                    window.soundfontAudioEngine.playNote(notes[i], 0.5);
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+                noteElements.forEach(el => {
+                    const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                    paths.forEach(p => {
+                        if (origColors.has(p)) {
+                            p.setAttribute('fill', origColors.get(p).fill);
+                            p.setAttribute('stroke', origColors.get(p).stroke);
+                        }
+                    });
+                });
+            } finally {
+                isPlaying = false;
+            }
+        }
+        
+        async function playBelow() {
+            if (isPlaying) return;
+            isPlaying = true;
+            try {
+                await window.soundfontAudioEngine.init();
+                await window.soundfontAudioEngine.setInstrument('piano');
+                const notes = ['C3', 'B2', 'A2', 'G2', 'F2'];
+                const container = document.getElementById('abc-below');
+                const noteElements = container.querySelectorAll('.abcjs-note_');
+                const origColors = new Map();
+                for (let i = 0; i < notes.length; i++) {
+                    noteElements.forEach(el => {
+                        const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (origColors.has(p)) {
+                                p.setAttribute('fill', origColors.get(p).fill);
+                                p.setAttribute('stroke', origColors.get(p).stroke);
+                            }
+                        });
+                    });
+                    if (noteElements[i]) {
+                        const paths = noteElements[i].querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (!origColors.has(p)) {
+                                origColors.set(p, {fill: p.getAttribute('fill'), stroke: p.getAttribute('stroke')});
+                            }
+                            p.setAttribute('fill', '#3fb950');
+                            p.setAttribute('stroke', '#3fb950');
+                        });
+                    }
+                    window.soundfontAudioEngine.playNote(notes[i], 0.5);
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+                noteElements.forEach(el => {
+                    const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                    paths.forEach(p => {
+                        if (origColors.has(p)) {
+                            p.setAttribute('fill', origColors.get(p).fill);
+                            p.setAttribute('stroke', origColors.get(p).stroke);
+                        }
+                    });
+                });
+            } finally {
+                isPlaying = false;
+            }
+        }
+        
+        new QuizGame('quiz-paragraph-6', quizQuestionsP6, {pointsPerCorrect: 5, showFeedback: true});
+    </script>
+</body>
+</html>

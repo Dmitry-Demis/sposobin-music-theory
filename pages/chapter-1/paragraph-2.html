@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§2. Свойства и качества звука — Теория Музыки</title>
+    <meta name="description" content="Четыре свойства музыкального звука: высота, длительность, громкость и тембр. Интерактивный урок по учебнику И.В. Способина.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- ABCjs from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/abcjs@6.2.3/dist/abcjs-basic-min.js"></script>
+
+    <!-- Soundfont for real instruments -->
+    <script src="https://cdn.jsdelivr.net/npm/soundfont-player@0.12.0/dist/soundfont-player.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/quiz-game.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/abcjs@6.2.3/abcjs-audio.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../../index.html" class="header-logo">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 18.5C10 19.88 8.88 21 7.5 21S5 19.88 5 18.5 6.12 16 7.5 16c.53 0 1.02.15 1.44.41L10 9V18.5z" fill="currentColor"/>
+                    <path d="M22 14.5c0 1.38-1.12 2.5-2.5 2.5S17 15.88 17 14.5s1.12-2.5 2.5-2.5c.53 0 1.02.15 1.44.41L22 5v9.5z" fill="currentColor"/>
+                    <line x1="10" y1="9" x2="22" y2="5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Теория Музыки
+            </a>
+
+            <nav class="header-nav">
+                <a href="../../index.html">Главная</a>
+                <a href="paragraph-1.html" class="active">Глава I</a>
+                <a href="paragraph-5.html">Глава I (прод.)</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="page-wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-title">Глава I. Звук. Его высота</div>
+                <ul class="sidebar-nav">
+                    <li><a href="paragraph-1.html"><span class="nav-number">§1</span> Звук</a></li>
+                    <li><a href="paragraph-2.html" class="active"><span class="nav-number">§2</span> Свойства звука</a></li>
+                    <li><a href="paragraph-3.html"><span class="nav-number">§3</span> Муз. система</a></li>
+                    <li><a href="paragraph-4.html"><span class="nav-number">§4</span> Ступени</a></li>
+                    <li><a href="paragraph-5.html"><span class="nav-number">§5</span> Нотный стан</a></li>
+                    <li><a href="paragraph-6.html"><span class="nav-number">§6</span> Доб. линии</a></li>
+                    <li><a href="paragraph-7.html"><span class="nav-number">§7</span> Октавы</a></li>
+                    <li><a href="paragraph-8.html"><span class="nav-number">§8</span> Диапазон</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="chapter-content">
+
+                <!-- Section Badge -->
+                <div class="section-badge section-badge--chapter">Глава I</div>
+                <h1>§ 2. Свойства и качества звука</h1>
+
+                <!-- ============================================================ -->
+                <!--  Introduction                                                -->
+                <!-- ============================================================ -->
+
+                <p>
+                    Музыкальный звук — это не просто волна, доходящая до нашего слуха. Каждый звук
+                    обладает особыми <span class="key-term">свойствами</span> и
+                    <span class="key-term">качествами</span>, которые делают его уникальным
+                    и узнаваемым. Именно благодаря этим свойствам мы можем отличить высокий звук
+                    от низкого, тихий от громкого, флейту от скрипки.
+                </p>
+
+                <p>
+                    В этом параграфе мы подробно рассмотрим <strong>четыре основных свойства</strong>
+                    музыкального звука, которые определяют его характер и позволяют создавать
+                    бесконечное разнообразие музыкальных образов.
+                </p>
+
+                <!-- ============================================================ -->
+                <!--  Section: Four Properties of Sound                           -->
+                <!-- ============================================================ -->
+
+                <h2 id="chetyire-svoistva">Четыре свойства звука</h2>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        Каждый музыкальный звук обладает <strong>четырьмя свойствами</strong>:
+                    </p>
+                    <ol>
+                        <li><strong>Высота</strong> — определяется частотой колебаний</li>
+                        <li><strong>Длительность</strong> — зависит от продолжительности колебаний</li>
+                        <li><strong>Громкость</strong> — зависит от амплитуды (силы) колебаний</li>
+                        <li><strong>Тембр</strong> — зависит от состава звука (обертонов)</li>
+                    </ol>
+                </div>
+
+                <p>
+                    Эти четыре свойства неразрывно связаны друг с другом. Любой музыкальный звук
+                    всегда обладает одновременно всеми четырьмя свойствами — он имеет определённую
+                    высоту, длится какое-то время, звучит с определённой громкостью и характеризуется
+                    своим неповторимым тембром.
+                </p>
+
+                <!-- Info Grid: Four Properties -->
+                <div class="info-grid">
+                    <div class="info-item" style="border-top: 3px solid var(--accent-blue);">
+                        <div class="info-icon">⬆️</div>
+                        <div class="info-text">
+                            <h4>Высота</h4>
+                            <p>
+                                Зависит от <strong>частоты колебаний</strong>. Чем чаще колебания —
+                                тем выше звук, чем реже — тем ниже.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="border-top: 3px solid var(--accent-purple);">
+                        <div class="info-icon">⏱️</div>
+                        <div class="info-text">
+                            <h4>Длительность</h4>
+                            <p>
+                                Зависит от <strong>продолжительности колебательного движения</strong>.
+                                Звук может быть долгим или коротким.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="border-top: 3px solid var(--accent-green);">
+                        <div class="info-icon">🔊</div>
+                        <div class="info-text">
+                            <h4>Громкость</h4>
+                            <p>
+                                Зависит от <strong>амплитуды (размаха) колебаний</strong>.
+                                Большая амплитуда — громче, малая — тише.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="border-top: 3px solid var(--accent-orange);">
+                        <div class="info-icon">🎨</div>
+                        <div class="info-text">
+                            <h4>Тембр</h4>
+                            <p>
+                                Зависит от <strong>состава звука</strong> (обертонов).
+                                Позволяет отличить скрипку от флейты, один голос от другого.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ============================================================ -->
+                <!--  Section: Pitch (Высота)                                     -->
+                <!-- ============================================================ -->
+
+                <h2 id="vysota-zvuka">1. Высота звука</h2>
+
+                <p>
+                    <span class="key-term">Высота звука</span> — это то свойство, которое позволяет
+                    нам различать высокие и низкие звуки. Высота звука определяется
+                    <strong>частотой колебаний</strong> звучащего тела.
+                </p>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Высота звука зависит от частоты колебаний:</strong>
+                    </p>
+                    <ul>
+                        <li>Чем <strong>чаще</strong> колебания — тем <strong>выше</strong> звук</li>
+                        <li>Чем <strong>реже</strong> колебания — тем <strong>ниже</strong> звук</li>
+                    </ul>
+                </div>
+
+                <h3 id="chastota-kolebaniy">Частота колебаний и высота</h3>
+
+                <p>
+                    Частота колебаний измеряется в <strong>герцах (Гц)</strong> — количестве
+                    колебаний в секунду. Например, если струна совершает 440 колебаний в секунду,
+                    мы слышим звук с частотой 440 Гц — это нота «ля» первой октавы.
+                </p>
+
+                <!-- SVG Diagram: Frequency -->
+                <div class="diagram-block">
+                    <div class="diagram-title">Частота колебаний определяет высоту звука</div>
+                    <svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">
+                        <!-- High frequency (high pitch) -->
+                        <text x="10" y="25" fill="#58a6ff" font-size="14" font-weight="600">Высокий звук (частые колебания)</text>
+                        <path d="M 50 80 Q 75 40, 100 80 T 150 80 T 200 80 T 250 80 T 300 80 T 350 80 T 400 80 T 450 80"
+                              fill="none" stroke="#58a6ff" stroke-width="2"/>
+                        <line x1="50" y1="80" x2="750" y2="80" stroke="#484f58" stroke-width="1" stroke-dasharray="5,5"/>
+                        <text x="480" y="75" fill="#8b949e" font-size="12">много колебаний = высокая частота</text>
+
+                        <!-- Low frequency (low pitch) -->
+                        <text x="10" y="165" fill="#bc8cff" font-size="14" font-weight="600">Низкий звук (редкие колебания)</text>
+                        <path d="M 50 220 Q 100 160, 150 220 T 250 220 T 350 220 T 450 220"
+                              fill="none" stroke="#bc8cff" stroke-width="2"/>
+                        <line x1="50" y1="220" x2="750" y2="220" stroke="#484f58" stroke-width="1" stroke-dasharray="5,5"/>
+                        <text x="480" y="215" fill="#8b949e" font-size="12">мало колебаний = низкая частота</text>
+                    </svg>
+                </div>
+
+                <div class="definition definition--note" data-label="Примечание">
+                    <p>
+                        Человеческое ухо способно воспринимать звуки с частотой примерно от
+                        <strong>16 до 20 000 Гц</strong>. Однако в музыке обычно используются
+                        звуки в диапазоне <strong>16-4000 Гц</strong>. Человеческий голос имеет
+                        диапазон примерно <strong>60-1000 Гц</strong>.
+                    </p>
+                </div>
+
+                <!-- ABC Example: High vs Low Notes -->
+                <div class="music-example">
+                    <h3>🎼 Высокий и низкий звук</h3>
+                    <p>Послушайте разницу между высоким (до второй октавы) и низким (до первой октавы) звуком:</p>
+                    <div id="abc-pitch-compare" class="abc-container"></div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-pitch-compare" class="instrument-select">
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="cello">🎻 Виолончель</option>
+                            <option value="flute">🎺 Флейта</option>
+                        </select>
+                        <button class="play-btn" onclick="playABC('abc-pitch-compare', 'instrument-pitch-compare')">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <!-- ABC Example: Chromatic Scale -->
+                <div class="music-example">
+                    <h3>🎼 Хроматическая гамма (изменение высоты)</h3>
+                    <p>Постепенное повышение высоты звука от ноты «до» до ноты «до» октавой выше:</p>
+                    <div id="abc-chromatic" class="abc-container"></div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-chromatic" class="instrument-select">
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="cello">🎻 Виолончель</option>
+                            <option value="flute">🎺 Флейта</option>
+                        </select>
+                        <button class="play-btn" onclick="playABC('abc-chromatic', 'instrument-chromatic')">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <!-- ============================================================ -->
+                <!--  Section: Duration (Длительность)                            -->
+                <!-- ============================================================ -->
+
+                <h2 id="dlitelnost-zvuka">2. Длительность звука</h2>
+
+                <p>
+                    <span class="key-term">Длительность звука</span> — это промежуток времени,
+                    в течение которого звук продолжает звучать. Длительность зависит от
+                    <strong>продолжительности колебательного движения</strong> звучащего тела.
+                </p>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Длительность звука</strong> определяется тем, как долго продолжаются
+                        колебания источника звука. Чем дольше колеблется струна, столб воздуха
+                        или мембрана — тем длиннее звучание.
+                    </p>
+                </div>
+
+                <p>
+                    В музыке длительность звуков имеет огромное значение. Различные длительности
+                    нот (целая, половинная, четвертная, восьмая и т.д.) создают
+                    <span class="key-term">ритмический рисунок</span> мелодии. Именно соотношение
+                    длительностей звуков формирует ритм — один из важнейших элементов музыки.
+                </p>
+
+                <!-- ABC Example: Different Durations -->
+                <div class="music-example">
+                    <h3>🎼 Различные длительности звука</h3>
+                    <p>Одна и та же нота «до», но разной длительности (целая, половинная, четвертная, восьмая):</p>
+                    <div id="abc-duration" class="abc-container"></div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-duration" class="instrument-select">
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="cello">🎻 Виолончель</option>
+                            <option value="flute">🎺 Флейта</option>
+                        </select>
+                        <button class="play-btn" onclick="playABC('abc-duration', 'instrument-duration')">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <div class="definition definition--important" data-label="Важно">
+                    <p>
+                        Длительности звуков и их соотношения подробно рассматриваются в главе III
+                        учебника, посвящённой ритму, метру и темпу. Там вы узнаете о различных
+                        нотных длительностях и их обозначениях.
+                    </p>
+                </div>
+
+                <!-- ============================================================ -->
+                <!--  Section: Loudness (Громкость)                               -->
+                <!-- ============================================================ -->
+
+                <h2 id="gromkost-zvuka">3. Громкость звука</h2>
+
+                <p>
+                    <span class="key-term">Громкость звука</span> — это свойство, которое позволяет
+                    нам различать тихие и громкие звуки. Громкость зависит от
+                    <strong>силы (амплитуды) колебаний</strong> звучащего тела.
+                </p>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Громкость звука зависит от амплитуды колебаний:</strong>
+                    </p>
+                    <ul>
+                        <li>Чем <strong>больше амплитуда</strong> (размах колебаний) — тем <strong>громче</strong> звук</li>
+                        <li>Чем <strong>меньше амплитуда</strong> — тем <strong>тише</strong> звук</li>
+                    </ul>
+                </div>
+
+                <h3 id="amplituda-kolebaniy">Амплитуда колебаний и громкость</h3>
+
+                <p>
+                    Когда музыкант сильнее нажимает на клавишу фортепиано или ударяет по струне,
+                    колебания получаются более размашистыми — амплитуда увеличивается. Это приводит
+                    к тому, что звук становится громче. И наоборот, лёгкое прикосновение создаёт
+                    колебания с малой амплитудой, и звук получается тихим.
+                </p>
+
+                <!-- SVG Diagram: Amplitude -->
+                <div class="diagram-block">
+                    <div class="diagram-title">Амплитуда колебаний определяет громкость звука</div>
+                    <svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">
+                        <!-- Loud sound (large amplitude) -->
+                        <text x="10" y="25" fill="#3fb950" font-size="14" font-weight="600">Громкий звук (большая амплитуда)</text>
+                        <path d="M 50 80 Q 100 20, 150 80 T 250 80 T 350 80 T 450 80"
+                              fill="none" stroke="#3fb950" stroke-width="2"/>
+                        <line x1="50" y1="80" x2="750" y2="80" stroke="#484f58" stroke-width="1" stroke-dasharray="5,5"/>
+                        <line x1="150" y1="20" x2="150" y2="140" stroke="#3fb950" stroke-width="1" stroke-dasharray="3,3"/>
+                        <text x="160" y="80" fill="#3fb950" font-size="12">большой размах</text>
+
+                        <!-- Quiet sound (small amplitude) -->
+                        <text x="10" y="180" fill="#f0883e" font-size="14" font-weight="600">Тихий звук (малая амплитуда)</text>
+                        <path d="M 50 220 Q 100 200, 150 220 T 250 220 T 350 220 T 450 220"
+                              fill="none" stroke="#f0883e" stroke-width="2"/>
+                        <line x1="50" y1="220" x2="750" y2="220" stroke="#484f58" stroke-width="1" stroke-dasharray="5,5"/>
+                        <line x1="150" y1="200" x2="150" y2="240" stroke="#f0883e" stroke-width="1" stroke-dasharray="3,3"/>
+                        <text x="160" y="220" fill="#f0883e" font-size="12">малый размах</text>
+                    </svg>
+                </div>
+
+                <h3 id="dinamika">Динамика в музыке</h3>
+
+                <p>
+                    В музыке изменение громкости называется <span class="key-term">динамикой</span>.
+                    Композиторы используют специальные обозначения для указания громкости:
+                    <em>piano</em> (тихо), <em>forte</em> (громко), <em>crescendo</em> (постепенно громче),
+                    <em>diminuendo</em> (постепенно тише) и другие.
+                </p>
+
+                <div class="definition definition--note" data-label="Примечание">
+                    <p>
+                        Вопросам музыкальной динамики посвящены главы III, XIV и XV учебника.
+                        Там подробно рассматриваются различные степени громкости и способы их обозначения.
+                    </p>
+                </div>
+
+                <!-- ============================================================ -->
+                <!--  Section: Timbre (Тембр)                                     -->
+                <!-- ============================================================ -->
+
+                <h2 id="tembr-zvuka">4. Тембр звука</h2>
+
+                <p>
+                    <span class="key-term">Тембр</span> (окраска звука) — это то особое качество,
+                    которое позволяет нам отличить один инструмент от другого или один голос от другого,
+                    даже если они играют одну и ту же ноту одинаковой громкости и длительности.
+                </p>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Тембр звука зависит от состава звука</strong> — наличия и силы
+                        <span class="key-term">обертонов</span> (дополнительных колебаний).
+                        Каждый музыкальный инструмент и каждый голос обладают своим уникальным
+                        составом обертонов, что создаёт неповторимую окраску звучания.
+                    </p>
+                </div>
+
+                <h3 id="obertony">Обертоны и окраска звука</h3>
+
+                <p>
+                    Когда звучит струна или любой другой музыкальный инструмент, мы слышим
+                    не только <strong>основной тон</strong>, но и множество дополнительных,
+                    более высоких звуков — <span class="key-term">обертонов</span>. Эти обертоны
+                    звучат тише основного тона и сливаются с ним в единое целое. Именно различное
+                    соотношение силы обертонов и создаёт уникальный тембр каждого инструмента.
+                </p>
+
+                <p>
+                    Например, у скрипки преобладают яркие высокие обертоны, что придаёт её звуку
+                    светлый, пронзительный характер. У флейты обертоны слабее, поэтому её звук
+                    более мягкий и округлый. У фортепиано — свой особый набор обертонов, отличающийся
+                    от других инструментов.
+                </p>
+
+                <!-- ABC Example: Same Melody, Different Instruments -->
+                <div class="music-example">
+                    <h3>🎼 Одна мелодия — разные инструменты (тембры)</h3>
+                    <p>Послушайте одну и ту же мелодию, исполненную на разных инструментах. Обратите внимание, как тембр меняет характер звучания:</p>
+                    <div id="abc-timbre-violin" class="abc-container"></div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-timbre-violin" class="instrument-select">
+                            <option value="violin" selected>🎻 Скрипка</option>
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="flute">🎺 Флейта</option>
+                            <option value="cello">🎻 Виолончель</option>
+                        </select>
+                        <button class="play-btn" onclick="playABC('abc-timbre-violin', 'instrument-timbre-violin')">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <div class="music-example">
+                    <h3>🎹 Та же мелодия на фортепиано</h3>
+                    <div id="abc-timbre-piano" class="abc-container"></div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-timbre-piano" class="instrument-select">
+                            <option value="acoustic_grand_piano" selected>🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="flute">🎺 Флейта</option>
+                            <option value="cello">🎻 Виолончель</option>
+                        </select>
+                        <button class="play-btn" onclick="playABC('abc-timbre-piano', 'instrument-timbre-piano')">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <div class="music-example">
+                    <h3>🎺 Та же мелодия на флейте</h3>
+                    <div id="abc-timbre-flute" class="abc-container"></div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-timbre-flute" class="instrument-select">
+                            <option value="flute" selected>🎺 Флейта</option>
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="cello">🎻 Виолончель</option>
+                        </select>
+                        <button class="play-btn" onclick="playABC('abc-timbre-flute', 'instrument-timbre-flute')">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <div class="definition definition--important" data-label="Важно">
+                    <p>
+                        Тембру посвящена глава XIV данного учебника. Там подробно рассматриваются
+                        особенности тембров различных музыкальных инструментов и человеческих голосов,
+                        а также способы их использования в музыкальных произведениях.
+                    </p>
+                </div>
+
+                <!-- ============================================================ -->
+                <!--  Section: Summary Table                                      -->
+                <!-- ============================================================ -->
+
+                <h2 id="svodka-svoystv">Сводная таблица свойств звука</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Свойство</th>
+                            <th>От чего зависит</th>
+                            <th>Как проявляется</th>
+                            <th>Где подробно</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Высота</strong></td>
+                            <td>От частоты колебаний</td>
+                            <td>Высокие и низкие звуки</td>
+                            <td>Главы I и II</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Длительность</strong></td>
+                            <td>От продолжительности колебаний</td>
+                            <td>Долгие и короткие звуки</td>
+                            <td>Глава III</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Громкость</strong></td>
+                            <td>От амплитуды (силы) колебаний</td>
+                            <td>Громкие и тихие звуки</td>
+                            <td>Главы III, XIV, XV</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Тембр</strong></td>
+                            <td>От состава звука (обертонов)</td>
+                            <td>Окраска звука разных инструментов</td>
+                            <td>Глава XIV</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- ============================================================ -->
+                <!--  Section: Interactive Piano                                  -->
+                <!-- ============================================================ -->
+
+                <h2 id="interaktivnoe-piano">Попробуйте сами</h2>
+
+                <p>
+                    Поэкспериментируйте с виртуальным пианино. Обратите внимание на различные
+                    свойства звуков: нажимая на разные клавиши, вы слышите звуки разной
+                    <strong>высоты</strong>; короткие и длинные нажатия создают разную
+                    <strong>длительность</strong>; сила нажатия может влиять на
+                    <strong>громкость</strong>; а уникальный <strong>тембр</strong> фортепиано
+                    отличается от других инструментов.
+                </p>
+
+                <div class="piano-container">
+                    <div id="piano-demo"></div>
+                </div>
+                <script>
+                    MiniPiano.create('piano-demo', {
+                        startNote: 'C3',
+                        endNote: 'C6',
+                        showLabels: true,
+                        labelType: 'both'
+                    });
+                </script>
+
+                <!-- ============================================================ -->
+                <!--  Section: Summary                                            -->
+                <!-- ============================================================ -->
+
+                <h2 id="itogi">Итоги параграфа</h2>
+
+                <div class="theory-card">
+                    <h4>Что мы узнали:</h4>
+                    <ul>
+                        <li>
+                            Каждый музыкальный звук обладает <strong>четырьмя свойствами</strong>:
+                            высотой, длительностью, громкостью и тембром.
+                        </li>
+                        <li>
+                            <strong>Высота звука</strong> зависит от частоты колебаний:
+                            чем чаще колебания — тем выше звук.
+                        </li>
+                        <li>
+                            <strong>Длительность звука</strong> зависит от продолжительности
+                            колебательного движения.
+                        </li>
+                        <li>
+                            <strong>Громкость звука</strong> зависит от амплитуды (размаха) колебаний:
+                            большая амплитуда — громче звук.
+                        </li>
+                        <li>
+                            <strong>Тембр звука</strong> зависит от состава звука (обертонов)
+                            и позволяет отличить один инструмент от другого.
+                        </li>
+                        <li>
+                            Все четыре свойства присутствуют в каждом музыкальном звуке одновременно
+                            и неразрывно связаны друг с другом.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- ============================================================ -->
+                <!--  Exercise Block - Quiz Game                                  -->
+                <!-- ============================================================ -->
+
+                <h2 id="quiz">🎮 Проверьте свои знания</h2>
+                <p>Пройдите интерактивный квиз и проверьте, как хорошо вы усвоили материал параграфа!</p>
+                <div id="quiz-paragraph-2"></div>
+
+                <!-- ============================================================ -->
+                <!--  Page Navigation: Prev / Next                                -->
+                <!-- ============================================================ -->
+
+                <nav class="page-nav">
+                    <a href="paragraph-1.html" class="page-nav-link">
+                        <span class="page-nav-label">&larr; Назад</span>
+                        <span class="page-nav-title">§1. Звук</span>
+                    </a>
+                    <a href="paragraph-3.html" class="page-nav-link page-nav-link--next">
+                        <span class="page-nav-label">Далее &rarr;</span>
+                        <span class="page-nav-title">§3. Муз. система</span>
+                    </a>
+                </nav>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Основано на учебнике «Элементарная теория музыки» — И.В. Способин, 1963</p>
+        <p style="margin-top: var(--space-2);">Интерактивный образовательный проект</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="../../js/soundfont-audio-engine.js"></script>
+    <script src="../../js/notation-player.js"></script>
+    <script src="../../js/piano.js"></script>
+    <script src="../../js/navigation.js"></script>
+    <script src="../../js/quiz-game.js"></script>
+    <script src="../../js/quiz-questions-p2.js"></script>
+
+    <script>
+        // Wait for page to load
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Page loaded, initializing ABC notation...');
+
+            // Wait for ABCJS to be available
+            function waitForABCJS(callback) {
+                if (typeof ABCJS !== 'undefined') {
+                    callback();
+                } else {
+                    console.log('Waiting for ABCJS...');
+                    setTimeout(() => waitForABCJS(callback), 100);
+                }
+            }
+
+            waitForABCJS(function() {
+                console.log('ABCJS loaded, rendering notation...');
+                initializeNotation();
+            });
+        });
+
+        // ABC Notation Examples
+        const pitchCompareABC = `X:1
+T:Высокий и низкий звук
+M:4/4
+K:C
+L:1/2
+C c | C c ||
+w: низ-кий вы-со-кий низ-кий вы-со-кий`;
+
+        const chromaticABC = `X:2
+T:Хроматическая гамма
+M:4/4
+L:1/4
+K:C
+C ^C D ^D | E F ^F G | ^G A ^A B | c4 ||`;
+
+        const durationABC = `X:3
+T:Различные длительности
+M:4/4
+K:C
+C4 | C2 z2 | C z C z | C/2C/2C/2C/2C/2C/2C/2C/2 ||
+w: це-лая по-ло-вин-ная чет-вер-тные восьмые`;
+
+        const timbreViolinABC = `X:4
+T:Простая мелодия
+M:4/4
+L:1/8
+K:C
+C2 D2 E2 F2 | G4 G4 | A2 A2 A2 A2 | G8 |
+F2 F2 F2 F2 | E4 E4 | D2 D2 D2 D2 | C8 ||`;
+
+        const timbrePianoABC = `X:5
+T:Простая мелодия
+M:4/4
+L:1/8
+K:C
+C2 D2 E2 F2 | G4 G4 | A2 A2 A2 A2 | G8 |
+F2 F2 F2 F2 | E4 E4 | D2 D2 D2 D2 | C8 ||`;
+
+        const timbreFluteABC = `X:6
+T:Простая мелодия
+M:4/4
+L:1/8
+K:C
+C2 D2 E2 F2 | G4 G4 | A2 A2 A2 A2 | G8 |
+F2 F2 F2 F2 | E4 E4 | D2 D2 D2 D2 | C8 ||`;
+
+        // Initialize notation rendering
+        function initializeNotation() {
+            try {
+                console.log('Rendering ABC notation...');
+
+                visualObjects['abc-pitch-compare'] = ABCJS.renderAbc("abc-pitch-compare", pitchCompareABC, {
+                    responsive: "resize",
+                    add_classes: true,
+                    clickListener: noteClickListener
+                })[0];
+                console.log('✓ abc-pitch-compare rendered');
+
+                visualObjects['abc-chromatic'] = ABCJS.renderAbc("abc-chromatic", chromaticABC, {
+                    responsive: "resize",
+                    add_classes: true,
+                    clickListener: noteClickListener
+                })[0];
+                console.log('✓ abc-chromatic rendered');
+
+                visualObjects['abc-duration'] = ABCJS.renderAbc("abc-duration", durationABC, {
+                    responsive: "resize",
+                    add_classes: true,
+                    clickListener: noteClickListener
+                })[0];
+                console.log('✓ abc-duration rendered');
+
+                visualObjects['abc-timbre-violin'] = ABCJS.renderAbc("abc-timbre-violin", timbreViolinABC, {
+                    responsive: "resize",
+                    add_classes: true,
+                    clickListener: noteClickListener
+                })[0];
+                console.log('✓ abc-timbre-violin rendered');
+
+                visualObjects['abc-timbre-piano'] = ABCJS.renderAbc("abc-timbre-piano", timbrePianoABC, {
+                    responsive: "resize",
+                    add_classes: true,
+                    clickListener: noteClickListener
+                })[0];
+                console.log('✓ abc-timbre-piano rendered');
+
+                visualObjects['abc-timbre-flute'] = ABCJS.renderAbc("abc-timbre-flute", timbreFluteABC, {
+                    responsive: "resize",
+                    add_classes: true,
+                    clickListener: noteClickListener
+                })[0];
+                console.log('✓ abc-timbre-flute rendered');
+
+                console.log('✅ All notation rendered successfully');
+            } catch (error) {
+                console.error('❌ Error rendering notation:', error);
+            }
+        }
+
+        // Store visual objects for reuse
+        let visualObjects = {};
+        let isPlaying = false;
+        let currentPlayback = null;
+
+        // Stop all active playback
+        function stopAllPlayback() {
+            isPlaying = false;
+            if (currentPlayback) {
+                clearTimeout(currentPlayback);
+                currentPlayback = null;
+            }
+
+            // Clear all highlights
+            document.querySelectorAll('.abcjs-note').forEach(note => {
+                note.classList.remove('abcjs-highlight');
+            });
+        }
+
+        // Click listener for individual notes
+        function noteClickListener(abcelem, tuneNumber, classes, analysis, drag, mouseEvent) {
+            if (!abcelem || !abcelem.midiPitches) return;
+
+            // Play the clicked note
+            if (window.soundfontAudioEngine && window.soundfontAudioEngine.currentInstrument) {
+                abcelem.midiPitches.forEach(pitch => {
+                    const noteName = midiToNoteName(pitch.pitch);
+                    const duration = pitch.duration || 0.5;
+                    window.soundfontAudioEngine.playNote(noteName, duration);
+                });
+            }
+        }
+
+        // Convert MIDI number to note name
+        function midiToNoteName(midi) {
+            const notes = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+            const octave = Math.floor(midi / 12) - 1;
+            const note = notes[midi % 12];
+            return note + octave;
+        }
+
+        // Universal play function
+        async function playABC(containerId, selectId) {
+            // Stop any previous playback
+            stopAllPlayback();
+
+            try {
+                // Get selected instrument
+                const select = document.getElementById(selectId);
+                const instrumentName = select ? select.value : 'acoustic_grand_piano';
+
+                console.log('🎵 Playing', containerId, 'with', instrumentName);
+
+                // Check if soundfont is available
+                if (typeof Soundfont === 'undefined') {
+                    alert('Soundfont библиотека не загружена. Проверьте подключение к интернету.');
+                    return;
+                }
+
+                // Initialize soundfont engine
+                if (!window.soundfontAudioEngine) {
+                    alert('Аудио движок не загружен. Перезагрузите страницу.');
+                    return;
+                }
+
+                // Initialize if needed
+                if (!window.soundfontAudioEngine.isInitialized) {
+                    console.log('Initializing audio engine...');
+                    await window.soundfontAudioEngine.init();
+                }
+
+                // Set instrument
+                console.log('Loading instrument:', instrumentName);
+                await window.soundfontAudioEngine.setInstrument(instrumentName);
+
+                // Get visual object
+                const visualObj = visualObjects[containerId];
+                if (!visualObj) {
+                    console.error('Visual object not found for:', containerId);
+                    alert('Ноты не загружены. Перезагрузите страницу.');
+                    return;
+                }
+
+                // Extract notes from visual object
+                const notes = [];
+                if (visualObj.lines && visualObj.lines[0] && visualObj.lines[0].staff) {
+                    visualObj.lines[0].staff.forEach(staff => {
+                        if (staff.voices) {
+                            staff.voices.forEach(voice => {
+                                voice.forEach(element => {
+                                    if (element.pitches) {
+                                        element.pitches.forEach(pitch => {
+                                            notes.push({
+                                                midi: pitch.pitch,
+                                                duration: element.duration || 0.5
+                                            });
+                                        });
+                                    }
+                                });
+                            });
+                        }
+                    });
+                }
+
+                if (notes.length === 0) {
+                    console.error('No notes found in', containerId);
+                    alert('Ноты не найдены в этом блоке.');
+                    return;
+                }
+
+                console.log('Found', notes.length, 'notes');
+                isPlaying = true;
+
+                // Play notes sequentially with GREEN highlighting
+                const container = document.getElementById(containerId);
+                const allNoteElements = container ? container.querySelectorAll('.abcjs-note_') : [];
+
+                // Store original colors
+                const originalColors = new Map();
+
+                for (let i = 0; i < notes.length && isPlaying; i++) {
+                    const note = notes[i];
+
+                    // Clear previous highlights
+                    allNoteElements.forEach((noteEl, idx) => {
+                        const paths = noteEl.querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(path => {
+                            if (originalColors.has(path)) {
+                                path.setAttribute('fill', originalColors.get(path).fill);
+                                path.setAttribute('stroke', originalColors.get(path).stroke);
+                            }
+                        });
+                    });
+
+                    // Highlight current note in GREEN
+                    if (allNoteElements[i]) {
+                        const currentNote = allNoteElements[i];
+                        const paths = currentNote.querySelectorAll('path, rect, circle, ellipse');
+
+                        paths.forEach(path => {
+                            // Store original color if not already stored
+                            if (!originalColors.has(path)) {
+                                originalColors.set(path, {
+                                    fill: path.getAttribute('fill'),
+                                    stroke: path.getAttribute('stroke')
+                                });
+                            }
+                            // Set GREEN color
+                            path.setAttribute('fill', '#3fb950');
+                            path.setAttribute('stroke', '#3fb950');
+                        });
+                    }
+
+                    // Play note
+                    const noteName = midiToNoteName(note.midi);
+                    await window.soundfontAudioEngine.playNote(noteName, note.duration);
+
+                    // Wait for note duration
+                    await new Promise(resolve => {
+                        currentPlayback = setTimeout(resolve, note.duration * 1000);
+                    });
+                }
+
+                // Clear all highlights when done
+                allNoteElements.forEach((noteEl) => {
+                    const paths = noteEl.querySelectorAll('path, rect, circle, ellipse');
+                    paths.forEach(path => {
+                        if (originalColors.has(path)) {
+                            path.setAttribute('fill', originalColors.get(path).fill);
+                            path.setAttribute('stroke', originalColors.get(path).stroke);
+                        }
+                    });
+                });
+
+                isPlaying = false;
+                currentPlayback = null;
+
+                console.log('✅ Playback finished');
+            } catch (error) {
+                console.error('❌ Ошибка воспроизведения:', error);
+                alert('Ошибка воспроизведения: ' + error.message);
+                stopAllPlayback();
+            }
+        }
+
+        // Auto-init soundfont on page load
+        document.addEventListener('DOMContentLoaded', async () => {
+            console.log('🔧 Page loaded, checking audio engine...');
+
+            if (typeof Soundfont === 'undefined') {
+                console.error('❌ Soundfont library not loaded!');
+                return;
+            }
+            console.log('✅ Soundfont library loaded');
+
+            if (window.soundfontAudioEngine) {
+                try {
+                    console.log('🎵 Initializing audio engine...');
+                    await window.soundfontAudioEngine.init();
+                    console.log('✅ Soundfont audio engine ready');
+                } catch (error) {
+                    console.error('❌ Failed to initialize audio:', error);
+                }
+            } else {
+                console.error('❌ soundfontAudioEngine not found in window!');
+            }
+        });
+
+        // Initialize Quiz Game
+        new QuizGame('quiz-paragraph-2', quizQuestionsP2, {
+            pointsPerCorrect: 5,
+            showFeedback: true
+        });
+    </script>
+
+</body>
+</html>

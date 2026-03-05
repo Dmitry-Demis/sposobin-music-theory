@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§3. Музыкальная система. Звукоряд — Теория Музыки</title>
+    <meta name="description" content="Музыкальная система звуков. Звукоряд и его организация. 88 клавиш фортепиано. Интерактивный урок по учебнику И.В. Способина.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- ABCjs from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/abcjs@6.2.3/dist/abcjs-basic-min.js"></script>
+
+    <!-- Soundfont for real instruments -->
+    <script src="https://cdn.jsdelivr.net/npm/soundfont-player@0.12.0/dist/soundfont-player.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/quiz-game.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../../index.html" class="header-logo">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 18.5C10 19.88 8.88 21 7.5 21S5 19.88 5 18.5 6.12 16 7.5 16c.53 0 1.02.15 1.44.41L10 9V18.5z" fill="currentColor"/>
+                    <path d="M22 14.5c0 1.38-1.12 2.5-2.5 2.5S17 15.88 17 14.5s1.12-2.5 2.5-2.5c.53 0 1.02.15 1.44.41L22 5v9.5z" fill="currentColor"/>
+                    <line x1="10" y1="9" x2="22" y2="5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Теория Музыки
+            </a>
+
+            <nav class="header-nav">
+                <a href="../../index.html">Главная</a>
+                <a href="paragraph-1.html" class="active">Глава I</a>
+                <a href="paragraph-5.html">Глава I (прод.)</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="page-wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-title">Глава I. Звук. Его высота</div>
+                <ul class="sidebar-nav">
+                    <li><a href="paragraph-1.html"><span class="nav-number">§1</span> Звук</a></li>
+                    <li><a href="paragraph-2.html"><span class="nav-number">§2</span> Свойства звука</a></li>
+                    <li><a href="paragraph-3.html" class="active"><span class="nav-number">§3</span> Муз. система</a></li>
+                    <li><a href="paragraph-4.html"><span class="nav-number">§4</span> Ступени</a></li>
+                    <li><a href="paragraph-5.html"><span class="nav-number">§5</span> Нотный стан</a></li>
+                    <li><a href="paragraph-6.html"><span class="nav-number">§6</span> Доб. линии</a></li>
+                    <li><a href="paragraph-7.html"><span class="nav-number">§7</span> Октавы</a></li>
+                    <li><a href="paragraph-8.html"><span class="nav-number">§8</span> Диапазон</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="chapter-content">
+
+                <!-- Section Badge -->
+                <div class="section-badge section-badge--chapter">Глава I</div>
+                <h1>§ 3. Музыкальная система. Звукоряд</h1>
+
+                <p>
+                    В предыдущих параграфах мы узнали, что звук может иметь различную высоту,
+                    которая зависит от частоты колебаний. Но в музыке используются не все возможные звуки,
+                    а только определённая их совокупность, образующая
+                    <span class="key-term">музыкальную систему</span>.
+                </p>
+
+                <h2 id="muzykalnaya-sistema">Что такое музыкальная система</h2>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Музыкальная система</strong> — это совокупность звуков определённой высоты,
+                        находящихся между собой в определённых высотных соотношениях и используемых
+                        для создания музыки.
+                    </p>
+                </div>
+
+                <p>
+                    Современная музыкальная система складывалась постепенно, на протяжении многих веков.
+                    Первоначально она включала небольшое количество звуков, но со временем расширялась.
+                    В настоящее время музыкальная система охватывает звуки в диапазоне примерно
+                    от 16 до 4000 Гц, что соответствует <strong>88 клавишам фортепиано</strong>.
+                </p>
+
+                <h2 id="zvukoryad">Звукоряд</h2>
+
+                <div class="definition" data-label="Определение">
+                    <p>
+                        <strong>Звукоряд</strong> — это последовательность звуков, расположенных
+                        в порядке их высоты (от низких к высоким или от высоких к низким).
+                    </p>
+                </div>
+
+                <p>
+                    Звукоряд можно представить себе как музыкальную «лестницу», где каждая
+                    «ступенька» — это звук определённой высоты. Поднимаясь по этой лестнице,
+                    мы переходим от более низких звуков к более высоким.
+                </p>
+
+                <!-- SVG Diagram: Musical System -->
+                <div class="diagram-block">
+                    <div class="diagram-title">Музыкальная система: от низких звуков к высоким</div>
+                    <svg viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">
+                        <!-- Arrow showing progression -->
+                        <defs>
+                            <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                                <polygon points="0 0, 10 3, 0 6" fill="#58a6ff" />
+                            </marker>
+                        </defs>
+
+                        <line x1="50" y1="170" x2="750" y2="30" stroke="#58a6ff" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+                        <!-- Low sounds -->
+                        <circle cx="100" cy="160" r="8" fill="#bc8cff"/>
+                        <text x="100" y="185" text-anchor="middle" fill="#bc8cff" font-size="12">Низкие</text>
+
+                        <!-- Mid-low sounds -->
+                        <circle cx="250" cy="120" r="8" fill="#bc8cff"/>
+                        <text x="250" y="145" text-anchor="middle" fill="#bc8cff" font-size="12">Средне-низкие</text>
+
+                        <!-- Mid sounds -->
+                        <circle cx="400" cy="80" r="8" fill="#f0883e"/>
+                        <text x="400" y="105" text-anchor="middle" fill="#f0883e" font-size="12">Средние</text>
+
+                        <!-- Mid-high sounds -->
+                        <circle cx="550" cy="50" r="8" fill="#58a6ff"/>
+                        <text x="550" y="75" text-anchor="middle" fill="#58a6ff" font-size="12">Средне-высокие</text>
+
+                        <!-- High sounds -->
+                        <circle cx="700" cy="40" r="8" fill="#58a6ff"/>
+                        <text x="700" y="25" text-anchor="middle" fill="#58a6ff" font-size="12">Высокие</text>
+
+                        <text x="400" y="195" text-anchor="middle" fill="#8b949e" font-size="14">Звукоряд — последовательность звуков от низких к высоким</text>
+                    </svg>
+                </div>
+
+                <h3 id="piano-88-keys">88 клавиш фортепиано</h3>
+
+                <p>
+                    Наиболее наглядно музыкальная система представлена на клавиатуре фортепиано.
+                    Современное фортепиано имеет <strong>88 клавиш</strong> (52 белые и 36 чёрных),
+                    которые охватывают весь диапазон звуков, используемых в музыке.
+                </p>
+
+                <div class="info-grid">
+                    <div class="info-item" style="border-top: 3px solid var(--accent-blue);">
+                        <div class="info-icon">🎹</div>
+                        <div class="info-text">
+                            <h4>88 клавиш</h4>
+                            <p>
+                                Фортепиано содержит 88 звуков различной высоты,
+                                от самого низкого до самого высокого.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="border-top: 3px solid var(--accent-green);">
+                        <div class="info-icon">⬜</div>
+                        <div class="info-text">
+                            <h4>52 белые клавиши</h4>
+                            <p>
+                                Белые клавиши образуют основу музыкального звукоряда
+                                и соответствуют основным ступеням.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="border-top: 3px solid var(--accent-purple);">
+                        <div class="info-icon">⬛</div>
+                        <div class="info-text">
+                            <h4>36 чёрных клавиш</h4>
+                            <p>
+                                Чёрные клавиши расположены между белыми
+                                и соответствуют производным ступеням.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 id="zvuki-razlichnoy-vysoty">Звуки различной высоты</h2>
+
+                <p>
+                    Все звуки музыкальной системы отличаются друг от друга по высоте.
+                    Однако среди них есть звуки, которые воспринимаются нашим слухом
+                    как особенно близкие друг другу, почти одинаковые по качеству,
+                    хотя и различные по высоте. Эти звуки получили одинаковые названия
+                    и составляют основу музыкальной системы.
+                </p>
+
+                <div class="definition definition--note" data-label="Важно">
+                    <p>
+                        Подробнее о названиях звуков, октавах и ступенях звукоряда
+                        мы узнаем в следующих параграфах. Здесь важно понять главное:
+                        музыкальная система — это не хаотичный набор звуков, а строго
+                        организованная система, в которой каждый звук занимает своё место.
+                    </p>
+                </div>
+
+                <!-- ABC Example: Ascending Scale -->
+                <div class="music-example">
+                    <h3>🎼 Восходящий звукоряд (До мажор)</h3>
+                    <p>Послушайте, как звуки располагаются по высоте от низкого до высокого:</p>
+                    <div id="abc-ascending" class="abc-container"></div>
+                    <div class="note-labels-container">
+                        <div class="note-label"><span class="ru">до</span><span class="lat">C</span></div>
+                        <div class="note-label"><span class="ru">ре</span><span class="lat">D</span></div>
+                        <div class="note-label"><span class="ru">ми</span><span class="lat">E</span></div>
+                        <div class="note-label"><span class="ru">фа</span><span class="lat">F</span></div>
+                        <div class="note-label"><span class="ru">соль</span><span class="lat">G</span></div>
+                        <div class="note-label"><span class="ru">ля</span><span class="lat">A</span></div>
+                        <div class="note-label"><span class="ru">си</span><span class="lat">B</span></div>
+                        <div class="note-label"><span class="ru">до</span><span class="lat">C</span></div>
+                    </div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-ascending" class="instrument-select">
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="cello">🎻 Виолончель</option>
+                            <option value="flute">🎺 Флейта</option>
+                        </select>
+                        <button class="play-btn" onclick="playScale()">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <!-- ABC Example: Descending Scale -->
+                <div class="music-example">
+                    <h3>🎼 Нисходящий звукоряд (До мажор)</h3>
+                    <p>А теперь послушайте звукоряд в обратном порядке — от высокого до низкого:</p>
+                    <div id="abc-descending" class="abc-container"></div>
+                    <div class="note-labels-container">
+                        <div class="note-label"><span class="ru">до</span><span class="lat">C</span></div>
+                        <div class="note-label"><span class="ru">си</span><span class="lat">B</span></div>
+                        <div class="note-label"><span class="ru">ля</span><span class="lat">A</span></div>
+                        <div class="note-label"><span class="ru">соль</span><span class="lat">G</span></div>
+                        <div class="note-label"><span class="ru">фа</span><span class="lat">F</span></div>
+                        <div class="note-label"><span class="ru">ми</span><span class="lat">E</span></div>
+                        <div class="note-label"><span class="ru">ре</span><span class="lat">D</span></div>
+                        <div class="note-label"><span class="ru">до</span><span class="lat">C</span></div>
+                    </div>
+                    <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                        <select id="instrument-descending" class="instrument-select">
+                            <option value="acoustic_grand_piano">🎹 Фортепиано</option>
+                            <option value="violin">🎻 Скрипка</option>
+                            <option value="cello">🎻 Виолончель</option>
+                            <option value="flute">🎺 Флейта</option>
+                        </select>
+                        <button class="play-btn" onclick="playDescending()">▶ Воспроизвести</button>
+                    </div>
+                </div>
+
+                <h2 id="itogi">Итоги параграфа</h2>
+
+                <div class="theory-card">
+                    <h4>Что мы узнали:</h4>
+                    <ul>
+                        <li>
+                            <strong>Музыкальная система</strong> — это совокупность звуков определённой высоты,
+                            используемых в музыке.
+                        </li>
+                        <li>
+                            <strong>Звукоряд</strong> — это последовательность звуков, расположенных
+                            по высоте от низких к высоким или наоборот.
+                        </li>
+                        <li>
+                            Современное фортепиано имеет <strong>88 клавиш</strong> (52 белые и 36 чёрных),
+                            охватывающих весь диапазон музыкальных звуков.
+                        </li>
+                        <li>
+                            Музыкальная система — это не случайный набор звуков, а строго организованная
+                            структура, где каждый звук занимает своё место.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quiz Game -->
+                <h2 id="quiz">🎮 Проверьте свои знания</h2>
+                <p>Пройдите интерактивный квиз и проверьте, как хорошо вы усвоили материал параграфа!</p>
+                <div id="quiz-paragraph-3"></div>
+
+                <!-- Page Navigation -->
+                <nav class="page-nav">
+                    <a href="paragraph-2.html" class="page-nav-link">
+                        <span class="page-nav-label">&larr; Назад</span>
+                        <span class="page-nav-title">§2. Свойства звука</span>
+                    </a>
+                    <a href="paragraph-4.html" class="page-nav-link page-nav-link--next">
+                        <span class="page-nav-label">Далее &rarr;</span>
+                        <span class="page-nav-title">§4. Ступени</span>
+                    </a>
+                </nav>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Основано на учебнике «Элементарная теория музыки» — И.В. Способин, 1963</p>
+        <p style="margin-top: var(--space-2);">Интерактивный образовательный проект</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="../../js/soundfont-audio-engine.js"></script>
+    <script src="../../js/note-highlighter.js"></script>
+    <script src="../../js/piano.js"></script>
+    <script src="../../js/navigation.js"></script>
+    <script src="../../js/quiz-game.js"></script>
+    <script src="../../js/quiz-questions-p3.js"></script>
+
+    <script>
+        // ABC notation
+        const ascendingABC = `X:1
+T:Восходящий звукоряд
+M:4/4
+K:C
+L:1/4
+C D E F | G A B c ||
+w: до ре ми фа соль ля си до`;
+
+        const descendingABC = `X:2
+T:Нисходящий звукоряд
+M:4/4
+K:C
+L:1/4
+c B A G | F E D C ||
+w: до си ля соль фа ми ре до`;
+
+        // Render notation
+        ABCJS.renderAbc("abc-ascending", ascendingABC, {
+            responsive: "resize",
+            add_classes: true
+        });
+
+        ABCJS.renderAbc("abc-descending", descendingABC, {
+            responsive: "resize",
+            add_classes: true
+        });
+
+        // Prevent multiple simultaneous playbacks
+        let isPlayingScale = false;
+
+        // Play ascending scale with highlighting
+        async function playScale() {
+            if (isPlayingScale) {
+                console.log('⏸️ Already playing, ignoring click');
+                return;
+            }
+            
+            isPlayingScale = true;
+            
+            try {
+                const select = document.getElementById('instrument-ascending');
+                const instrumentMap = {
+                    'acoustic_grand_piano': 'piano',
+                    'violin': 'violin',
+                    'cello': 'cello',
+                    'flute': 'flute'
+                };
+                const instrument = instrumentMap[select.value] || 'piano';
+
+                await window.soundfontAudioEngine.init();
+                await window.soundfontAudioEngine.setInstrument(instrument);
+
+                const notes = ['C4', 'D4', 'E4', 'F4', 'G4', 'A4', 'B4', 'C5'];
+                const container = document.getElementById('abc-ascending');
+                const noteElements = container.querySelectorAll('.abcjs-note_');
+
+                const origColors = new Map();
+
+                for (let i = 0; i < notes.length; i++) {
+                    // Clear previous
+                    noteElements.forEach(el => {
+                        const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (origColors.has(p)) {
+                                p.setAttribute('fill', origColors.get(p).fill);
+                                p.setAttribute('stroke', origColors.get(p).stroke);
+                            }
+                        });
+                    });
+
+                    // Highlight current in GREEN
+                    if (noteElements[i]) {
+                        const paths = noteElements[i].querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (!origColors.has(p)) {
+                                origColors.set(p, {
+                                    fill: p.getAttribute('fill'),
+                                    stroke: p.getAttribute('stroke')
+                                });
+                            }
+                            p.setAttribute('fill', '#00ff88');
+                            p.setAttribute('stroke', '#00ff88');
+                        });
+                    }
+
+                    // Play note
+                    window.soundfontAudioEngine.playNote(notes[i], 0.5);
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+
+                // Clear all
+                noteElements.forEach(el => {
+                    const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                    paths.forEach(p => {
+                        if (origColors.has(p)) {
+                            p.setAttribute('fill', origColors.get(p).fill);
+                            p.setAttribute('stroke', origColors.get(p).stroke);
+                        }
+                    });
+                });
+
+                console.log('✅ Playback finished');
+            } catch (error) {
+                console.error('❌ Error:', error);
+            } finally {
+                isPlayingScale = false;
+            }
+        }
+
+        // Play descending scale with highlighting
+        async function playDescending() {
+            if (isPlayingScale) {
+                console.log('⏸️ Already playing, ignoring click');
+                return;
+            }
+            
+            isPlayingScale = true;
+            
+            try {
+                const select = document.getElementById('instrument-descending');
+                const instrumentMap = {
+                    'acoustic_grand_piano': 'piano',
+                    'violin': 'violin',
+                    'cello': 'cello',
+                    'flute': 'flute'
+                };
+                const instrument = instrumentMap[select.value] || 'piano';
+
+                await window.soundfontAudioEngine.init();
+                await window.soundfontAudioEngine.setInstrument(instrument);
+
+                const notes = ['C5', 'B4', 'A4', 'G4', 'F4', 'E4', 'D4', 'C4'];
+                const container = document.getElementById('abc-descending');
+                const noteElements = container.querySelectorAll('.abcjs-note_');
+
+                const origColors = new Map();
+
+                for (let i = 0; i < notes.length; i++) {
+                    // Clear previous
+                    noteElements.forEach(el => {
+                        const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (origColors.has(p)) {
+                                p.setAttribute('fill', origColors.get(p).fill);
+                                p.setAttribute('stroke', origColors.get(p).stroke);
+                            }
+                        });
+                    });
+
+                    // Highlight current in GREEN
+                    if (noteElements[i]) {
+                        const paths = noteElements[i].querySelectorAll('path, rect, circle, ellipse');
+                        paths.forEach(p => {
+                            if (!origColors.has(p)) {
+                                origColors.set(p, {
+                                    fill: p.getAttribute('fill'),
+                                    stroke: p.getAttribute('stroke')
+                                });
+                            }
+                            p.setAttribute('fill', '#00ff88');
+                            p.setAttribute('stroke', '#00ff88');
+                        });
+                    }
+
+                    // Play note
+                    window.soundfontAudioEngine.playNote(notes[i], 0.5);
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+
+                // Clear all
+                noteElements.forEach(el => {
+                    const paths = el.querySelectorAll('path, rect, circle, ellipse');
+                    paths.forEach(p => {
+                        if (origColors.has(p)) {
+                            p.setAttribute('fill', origColors.get(p).fill);
+                            p.setAttribute('stroke', origColors.get(p).stroke);
+                        }
+                    });
+                });
+
+                console.log('✅ Playback finished');
+            } catch (error) {
+                console.error('❌ Error:', error);
+            } finally {
+                isPlayingScale = false;
+            }
+        }
+
+        // Initialize Quiz Game
+        new QuizGame('quiz-paragraph-3', quizQuestionsP3, {
+            pointsPerCorrect: 5,
+            showFeedback: true
+        });
+    </script>
+
+</body>
+</html>

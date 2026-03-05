@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>§8. Диапазон. Регистр — Теория Музыки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/abcjs@6.2.3/dist/abcjs-basic-min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/soundfont-player@0.12.0/dist/soundfont-player.min.js"></script>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/quiz-game.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../../index.html" class="header-logo">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 18.5C10 19.88 8.88 21 7.5 21S5 19.88 5 18.5 6.12 16 7.5 16c.53 0 1.02.15 1.44.41L10 9V18.5z" fill="currentColor"/>
+                    <path d="M22 14.5c0 1.38-1.12 2.5-2.5 2.5S17 15.88 17 14.5s1.12-2.5 2.5-2.5c.53 0 1.02.15 1.44.41L22 5v9.5z" fill="currentColor"/>
+                    <line x1="10" y1="9" x2="22" y2="5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                Теория Музыки
+            </a>
+            <nav class="header-nav">
+                <a href="../../index.html">Главная</a>
+                <a href="paragraph-1.html" class="active">Глава I</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Открыть меню">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+    <div class="page-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-title">Глава I. Звук. Его высота</div>
+                <ul class="sidebar-nav">
+                    <li><a href="paragraph-1.html"><span class="nav-number">§1</span> Звук</a></li>
+                    <li><a href="paragraph-2.html"><span class="nav-number">§2</span> Свойства звука</a></li>
+                    <li><a href="paragraph-3.html"><span class="nav-number">§3</span> Муз. система</a></li>
+                    <li><a href="paragraph-4.html"><span class="nav-number">§4</span> Ступени</a></li>
+                    <li><a href="paragraph-5.html"><span class="nav-number">§5</span> Нотный стан</a></li>
+                    <li><a href="paragraph-6.html"><span class="nav-number">§6</span> Доб. линии</a></li>
+                    <li><a href="paragraph-7.html"><span class="nav-number">§7</span> Октавы</a></li>
+                    <li><a href="paragraph-8.html" class="active"><span class="nav-number">§8</span> Диапазон</a></li>
+                </ul>
+            </div>
+        </aside>
+        <main class="main-content">
+            <div class="chapter-content">
+                <div class="section-badge section-badge--chapter">Глава I</div>
+                <h1>§ 8. Диапазон. Регистр</h1>
+                
+                <h2 id="diapason">Музыкальный диапазон</h2>
+                <div class="definition" data-label="Определение">
+                    <p><strong>Музыкальный диапазон</strong> — это общий объём звукоряда, выражающийся в расстоянии от самого нижнего до самого верхнего его звука.</p>
+                </div>
+                
+                <p>Полный музыкальный диапазон: от <strong>Ля₂</strong> (субконтроктава) до <strong>до⁵</strong> (пятая октава).</p>
+                
+                <h2 id="diapazony-golosov">🎤 Диапазоны голосов и инструментов</h2>
+                <p>Каждый голос и инструмент имеет свой диапазон — набор звуков, которые он может воспроизвести.</p>
+                
+                <div class="theory-card">
+                    <h4>Диапазоны человеческих голосов</h4>
+                    <table style="width: 100%; margin-top: 15px;">
+                        <thead>
+                            <tr>
+                                <th>Голос</th>
+                                <th>Примерный диапазон</th>
+                                <th>Послушать</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>🎤 Бас</td>
+                                <td>Ми — ми¹</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('E2', 'E4')">▶</button></td>
+                            </tr>
+                            <tr>
+                                <td>🎤 Тенор</td>
+                                <td>до — до²</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('C3', 'C5')">▶</button></td>
+                            </tr>
+                            <tr>
+                                <td>🎤 Альт</td>
+                                <td>фа — фа²</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('F3', 'F5')">▶</button></td>
+                            </tr>
+                            <tr>
+                                <td>🎤 Сопрано</td>
+                                <td>до¹ — до³</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('C4', 'C6')">▶</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="theory-card" style="margin-top: 20px;">
+                    <h4>Диапазоны инструментов</h4>
+                    <table style="width: 100%; margin-top: 15px;">
+                        <thead>
+                            <tr>
+                                <th>Инструмент</th>
+                                <th>Примерный диапазон</th>
+                                <th>Послушать</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>🎹 Фортепиано</td>
+                                <td>Ля₂ — до⁵</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('A0', 'C8')">▶</button></td>
+                            </tr>
+                            <tr>
+                                <td>🎻 Скрипка</td>
+                                <td>соль — ля⁴</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('G3', 'A7')">▶</button></td>
+                            </tr>
+                            <tr>
+                                <td>🎺 Флейта</td>
+                                <td>до¹ — до⁴</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('C4', 'C7')">▶</button></td>
+                            </tr>
+                            <tr>
+                                <td>🎸 Гитара</td>
+                                <td>Ми — си²</td>
+                                <td><button class="play-btn" style="padding: 5px 10px; font-size: 12px;" onclick="playRange('E2', 'B5')">▶</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="registr">Регистр</h2>
+                <div class="definition" data-label="Определение">
+                    <p><strong>Регистр</strong> — это часть (отрезок) всего музыкального диапазона, а также диапазона отдельного голоса или инструмента.</p>
+                </div>
+                
+                <h3>Регистры музыкального диапазона</h3>
+                <div class="info-grid">
+                    <div class="info-item" style="border-top: 3px solid var(--accent-blue);">
+                        <div class="info-icon">🔽</div>
+                        <div class="info-text">
+                            <h4>Низкий регистр</h4>
+                            <p>Субконтроктава, Контроктава, Большая октава</p>
+                            <button class="play-btn" onclick="playRegister('low')">▶ Послушать</button>
+                        </div>
+                    </div>
+                    <div class="info-item" style="border-top: 3px solid var(--accent-green);">
+                        <div class="info-icon">🎯</div>
+                        <div class="info-text">
+                            <h4>Средний регистр</h4>
+                            <p>Малая, Первая, Вторая октавы</p>
+                            <button class="play-btn" onclick="playRegister('mid')">▶ Послушать</button>
+                        </div>
+                    </div>
+                    <div class="info-item" style="border-top: 3px solid var(--accent-purple);">
+                        <div class="info-icon">🔼</div>
+                        <div class="info-text">
+                            <h4>Высокий регистр</h4>
+                            <p>Третья, Четвёртая, Пятая октавы</p>
+                            <button class="play-btn" onclick="playRegister('high')">▶ Послушать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 id="otnositelnost">Относительность регистров</h2>
+                <div class="definition definition--important" data-label="Важно">
+                    <p>Регистры разных голосов и инструментов часто не совпадают. Например, <strong>высокий регистр баса</strong> соответствует <strong>низкому регистру альта</strong>.</p>
+                </div>
+                
+                <div class="music-example">
+                    <h3>🎵 Сравнение регистров</h3>
+                    <p>Одна и та же нота в разных голосах воспринимается по-разному:</p>
+                    <div id="abc-registers" class="abc-container"></div>
+                    <button class="play-btn" onclick="playRegisters()">▶ Воспроизвести</button>
+                </div>
+
+                <h2 id="piano">🎹 Интерактивное пианино</h2>
+                <p>Исследуйте разные регистры на клавиатуре:</p>
+                <div class="piano-container">
+                    <div id="piano-paragraph-8"></div>
+                </div>
+
+                <h2 id="itogi">Итоги параграфа</h2>
+                <div class="theory-card">
+                    <h4>Что мы узнали:</h4>
+                    <ul>
+                        <li><strong>Музыкальный диапазон</strong> — общий объём звукоряда от Ля₂ до до⁵.</li>
+                        <li>Каждый голос и инструмент имеет свой <strong>диапазон</strong>.</li>
+                        <li><strong>Регистр</strong> — часть музыкального диапазона.</li>
+                        <li>Выделяют <strong>низкий, средний и высокий</strong> регистры.</li>
+                        <li>Регистры разных голосов и инструментов <strong>относительны</strong>.</li>
+                    </ul>
+                </div>
+
+                <h2 id="quiz">🎮 Проверьте свои знания</h2>
+                <div id="quiz-paragraph-8"></div>
+
+                <nav class="page-nav">
+                    <a href="paragraph-7.html" class="page-nav-link">
+                        <span class="page-nav-label">&larr; Назад</span>
+                        <span class="page-nav-title">§7. Октавы</span>
+                    </a>
+                    <a href="../../index.html" class="page-nav-link page-nav-link--next">
+                        <span class="page-nav-label">На главную &rarr;</span>
+                        <span class="page-nav-title">Главная страница</span>
+                    </a>
+                </nav>
+            </div>
+        </main>
+    </div>
+    <footer class="site-footer">
+        <p>Основано на учебнике «Элементарная теория музыки» — И.В. Способин, 1963</p>
+        <p style="margin-top: var(--space-2);">Интерактивный образовательный проект</p>
+    </footer>
+    <script src="../../js/soundfont-audio-engine.js"></script>
+    <script src="../../js/piano.js"></script>
+    <script src="../../js/navigation.js"></script>
+    <script src="../../js/quiz-game.js"></script>
+    <script src="../../js/quiz-questions-p8.js"></script>
+    <script>
+        const registersABC = `X:1\nT:Сравнение регистров\nM:4/4\nK:C\nL:1/4\nV:1 clef=bass name="Бас (высокий)"\nV:2 clef=treble name="Альт (низкий)"\n[V:1] c d e f |\n[V:2] c d e f |`;
+        
+        ABCJS.renderAbc("abc-registers", registersABC, {responsive: "resize", add_classes: true});
+        MiniPiano.create('piano-paragraph-8', {startNote: 'C1', endNote: 'C7', showLabels: true, labelType: 'both'});
+        
+        async function playRange(start, end) {
+            await window.soundfontAudioEngine.init();
+            await window.soundfontAudioEngine.setInstrument('piano');
+            window.soundfontAudioEngine.playNote(start, 1);
+            setTimeout(() => window.soundfontAudioEngine.playNote(end, 1), 1200);
+        }
+        
+        async function playRegister(type) {
+            await window.soundfontAudioEngine.init();
+            await window.soundfontAudioEngine.setInstrument('piano');
+            let notes = [];
+            if (type === 'low') notes = ['C2', 'E2', 'G2', 'C3'];
+            if (type === 'mid') notes = ['C3', 'E3', 'G3', 'C4', 'E4', 'G4', 'C5'];
+            if (type === 'high') notes = ['C6', 'E6', 'G6', 'C7'];
+            for (let i = 0; i < notes.length; i++) {
+                window.soundfontAudioEngine.playNote(notes[i], 0.5);
+                await new Promise(resolve => setTimeout(resolve, 500));
+            }
+        }
+        
+        async function playRegisters() {
+            await window.soundfontAudioEngine.init();
+            await window.soundfontAudioEngine.setInstrument('piano');
+            const bass = ['C3', 'D3', 'E3', 'F3'];
+            const alto = ['C4', 'D4', 'E4', 'F4'];
+            for (let i = 0; i < bass.length; i++) {
+                window.soundfontAudioEngine.playNote(bass[i], 0.4);
+                window.soundfontAudioEngine.playNote(alto[i], 0.4);
+                await new Promise(resolve => setTimeout(resolve, 500));
+            }
+        }
+        
+        new QuizGame('quiz-paragraph-8', quizQuestionsP8, {pointsPerCorrect: 5, showFeedback: true});
+    </script>
+</body>
+</html>
